@@ -1,1 +1,0 @@
-# JanEshkUmaR LogBook
